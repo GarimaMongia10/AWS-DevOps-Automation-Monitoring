@@ -1,0 +1,23 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.*
+
+# Backups
+*.backup
+*.bak
+
+# Credentials and private keys
+*.pem
+*.key
+credentials
+.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
